@@ -1,0 +1,8 @@
+{
+  "path": "vendor/qcom/sdclang/config",
+  "repository": "cloyuri_android_vendor_qcom_sdclang_config",
+  "source_revision": "5433d0b6d8fd649266002f481aff039bc542b2ca",
+  "history": "current source snapshot; upstream ancestry is not included",
+  "excluded_files": [],
+  "verified_upstream_test_keys": []
+}
